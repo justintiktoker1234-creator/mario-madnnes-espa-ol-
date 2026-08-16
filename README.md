@@ -1,4 +1,4 @@
-# mario-madnnes esicin español
+# mario madnnes edición español
 chicos y chicas hoy les informo que estoy trabajando en un proyecto totalmente nuevo y estén atentos a las siguientes noticias que les podría compartir ya que se vienen nuevas cositas y se aplicarán ahora en adelante en todos los mods ahora en adelante 
 
 1_tendran apartado de gráficos que solo ustedes pueden escoger y es claro que eso lo tendrán desde el archivo zip solo lo extraen y ven el nombre del mod con los gráficos que a ustedes les gustaría usar o necesitan usar y así ustedes pueden elegir la cantidad que quiere que consuma ya siendo que tiene problemas de rendimiento o ya siendo que busquen calidad y tengan un buen dispositivo los gráficos serán
